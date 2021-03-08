@@ -4,7 +4,7 @@ The most important directories of a theme are `layouts/` and `static/`. HTML tem
 
 The file `archetypes/default.md` defines the default template based on which users can create new posts. In this theme ("Xmin"), default.md only provided empty YAML metadata. 
 
-The `_default/` directory is where you put the default templates for your web pages.
+The `_default/` directory is where you put the default templates for your web pages. (our repo: `GitHub\sciencevideojournal\themes\github.com\wowchemy\wowchemy-hugo-modules\wowchemy\layouts\_default`)
 
 You see a lot of pairs of double curly braces `{{}}`, and that is how you program the templates using Hugo’s variables and functions.
 
