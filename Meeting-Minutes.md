@@ -10,6 +10,7 @@
             * scrape Google Scholar? (i think this is illegal)
             * scrape researchgate (if not illegal, writing a crawler/scraper for this would be so much fun)
             * or maybe researchgate or some other organization has a database of scientists and their associated keywords
+            * How can we legitimately scrape for reviewers?
     1. how do we not replicate the problems of the existing review process?
     1. how do we ensure >3-5 eyes on the product? public comment + vetted review + aggregate scores (rotten tomatoes model)
 * the three of us should make videos. would be mad educational.
