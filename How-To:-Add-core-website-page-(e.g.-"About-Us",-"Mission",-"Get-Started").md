@@ -1,6 +1,8 @@
-If root directory = `GitHub/sciencevideojournal`
+Follow the steps below if you're adding a new "major section" of the website that isn't necessarily recurring content like posts.
 
-# Add a new page inside `content` folder
+* Root directory = `GitHub/sciencevideojournal`
+
+# Add a new content page inside `content` folder
 
 1. Create a new folder inside `root/content/<new_folder>` e.g. `sciencevideojournal/content/mission` 
 2. Initialize folder by creating an `MD` file named `_index.md` 
@@ -28,7 +30,9 @@ title: Mission
 ---
 ```
 
-4. Add new folder to navigation menus in `root/config/_default/menus.toml` file. Add a new section where the `url` param equals the new folder's name e.g. 
+# Add navigation links to website menu and banner
+
+4. Add new folder to navigation menus in the `root/config/_default/menus.toml` file. Add a new section inside the file where the `url` param equals the new folder's name (case-sensitive) e.g. 
 
 ```
 [[main]]
@@ -37,4 +41,3 @@ title: Mission
   weight = 20
 ```
 
-5. Add new folder to main banner page (optional)
