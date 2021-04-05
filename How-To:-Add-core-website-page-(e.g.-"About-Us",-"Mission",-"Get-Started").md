@@ -41,9 +41,13 @@ title: Mission
   weight = 20
 ```
 
+# Add content
+
+5. You can add actual content by directly editing the `index.md` file. `hugo_build()` will then convert this markdown file into HTML
+
 # Launch content
 
-5. Serve up new content to web, in R: 
+6. Serve up new content to web, in R: 
 
 ```
 blogdown::serve_site() 
