@@ -41,3 +41,12 @@ title: Mission
   weight = 20
 ```
 
+5. Serve up new content to web, in R: 
+
+```
+blogdown::serve_site() 
+blogdown::hugo_build()
+```
+
+Then commit and push your changes to the root GitHub repository. wowchemy will serve up the new content within minutes. 
+
