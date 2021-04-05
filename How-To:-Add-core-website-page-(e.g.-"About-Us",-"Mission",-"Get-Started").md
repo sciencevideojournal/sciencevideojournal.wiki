@@ -28,4 +28,13 @@ title: Mission
 ---
 ```
 
-4. Add new folder to navigation menus and header banner
+4. Add new folder to navigation menus in `root/config/_default/menus.toml` file. Add a new section where the `url` param equals the new folder's name e.g. 
+
+```
+[[main]]
+  name = "Mission"
+  url = "mission/"
+  weight = 20
+```
+
+5. Add new folder to main banner page (optional)
